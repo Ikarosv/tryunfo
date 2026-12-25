@@ -1,4 +1,16 @@
-# :construction: README em construção ! :construction:
+# tryunfo
+
+Editor de cartas em React com atributos, prévia e filtros de coleção.
+
+## Por onde começar
+
+- [src/components/Card.jsx](./src/components/Card.jsx)
+- [src/components/InputFilter.jsx](./src/components/InputFilter.jsx)
+
+## Sugestão de validação
+
+Testar o limite de pontos dos atributos e o filtro por nome.
+
 <!-- Olá, Tryber!
 Esse é apenas um arquivo inicial para o README do seu projeto.
 É essencial que você preencha esse documento por conta própria, ok?
